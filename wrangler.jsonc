@@ -1,8 +1,9 @@
 {
-    "name": "nexaapi-docs",
-    "compatibility_date": "2026-12-11",
-    "assets": {
-      "directory": "./build"
-    }
-  }
+  "name": "nexaapi-docs",
+  "compatibility_date": "2026-12-11",
+  "assets": {
+    "directory": "./build"
+  },
+  "previews": {}
+}
   
